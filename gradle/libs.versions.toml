@@ -10,7 +10,7 @@ jgit = "5.13.5.202508271544-r"
 
 # libs
 asm = "9.11.1"
-jaxen = "2.0.6"
+jaxen = "2.1.0"
 
 # testing
 assertj = "3.27.7"
