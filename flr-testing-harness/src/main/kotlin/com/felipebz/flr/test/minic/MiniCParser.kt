@@ -9,7 +9,7 @@ package com.felipebz.flr.test.minic
 import com.felipebz.flr.api.AstNode
 import com.felipebz.flr.api.Grammar
 import com.felipebz.flr.impl.Parser
-import java.io.File
+import java.nio.file.Path
 
 public object MiniCParser {
     private val P = create()
@@ -20,11 +20,9 @@ public object MiniCParser {
 
 
     public fun parseFile(filePath: String): AstNode {
-        val file = File(MiniCParser::class.java.getResource(filePath).path)
-        if (!file.exists()) {
-            throw AssertionError("The file \"$filePath\" does not exist.")
-        }
-        return P.parse(file)
+        val resource = MiniCParser::class.java.getResource(filePath)
+            ?: throw AssertionError("The file \"$filePath\" does not exist.")
+        return P.parse(Path.of(resource.toURI()).toFile())
     }
 
 
