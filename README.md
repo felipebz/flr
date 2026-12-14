@@ -3,7 +3,7 @@
 [![Build](https://github.com/felipebz/flr/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/felipebz/flr/actions/workflows/build.yml)
 [![Quality Gate Status](https://sonarqube.felipebz.com/api/project_badges/measure?project=com.felipebz.flr%3Aflr&metric=alert_status&token=sqb_6d18637c91a4b22ae95a16b83a41be69b7aa900d)](https://sonarqube.felipebz.com/dashboard?id=com.felipebz.flr%3Aflr)
 
-FLR is a lightweight Java library which provides everything required to analyse any piece of source code. Using FLR, you can quickly create a lexer, a parser, and some AST visitors to implement quality rules or compute measures.
+FLR is a Kotlin library for building lexers and parsers. You define a grammar in code and get a parser that builds an AST, with tokens, visitors and XPath navigation over the tree: the base on which source code analyzers are built.
 
 FLR is a fork of [SonarSource Language Recognizer](https://github.com/SonarSource/sslr/). 
 
@@ -14,7 +14,7 @@ Here are the main features of FLR:
    * Just add a dependency on a jar file (or several jars, according to what you want to use: lexer/parser, toolkit...)
    * No special step to add to the build process
    * No "untouchable" generated code
-* Everything in Java
+* Everything in code
    * Definition of grammar and lexer directly in code, using Java or Kotlin
    * No break in IDE support (syntax highlighting, code navigation, refactoring, etc)
   
